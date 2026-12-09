@@ -1,0 +1,1 @@
+web: cd student_information_system && python manage.py migrate --noinput --database default && python manage.py migrate --noinput --database teachers && gunicorn student_information_system.wsgi:application --bind 0.0.0.0:$PORT
