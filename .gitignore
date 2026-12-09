@@ -1,0 +1,26 @@
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite
+*.db
+
+media/
+staticfiles/
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+.vscode/
+.idea/
+.DS_Store
+
+# Local data export containing teacher contact details.
+/teachers.json
